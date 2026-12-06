@@ -20,6 +20,7 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+```
 // gedit up_counter.v
  
 module up_counter (
@@ -38,10 +39,9 @@ module up_counter (
     end
 endmodule
 
+```
 ## Testbench Program
-
-
-
+```
 // gedit tb7.v
  
 module tb7;
@@ -84,7 +84,7 @@ module tb7;
         en = 0;
         @(negedge clk);
         @(negedge clk);
- 
+
         // ---- Apply reset again mid-simulation ----
         rst = 1;
         @(negedge clk);
@@ -94,7 +94,7 @@ module tb7;
         #20 $finish;
     end
 endmodule
-
+```
 ## Operation / Truth Table
 
 State transition (en = 1, rst = 0 unless noted)
@@ -155,10 +155,11 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 123702" src="https://github.com/user-attachments/assets/4bc0ff1b-01a2-4714-89de-c6f08560c91f" />
+
+
 ## Output
-
-<img width="1900" height="1022" alt="exp 7" src="https://github.com/user-attachments/assets/b299137d-d199-49d5-8746-f454d11606af" />
-
+<img width="1841" height="1013" alt="Screenshot 2026-11-30 123804" src="https://github.com/user-attachments/assets/6fc78324-e305-4e25-8014-ad75f6d9057d" />
 
 ## Viva-Voce Questions
 
